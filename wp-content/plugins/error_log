@@ -1,0 +1,92 @@
+[20-Apr-2024 00:30:16 America/Chicago] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home1/tansennda/public_html/wp-content/plugins/hello.php:69
+Stack trace:
+#0 {main}
+  thrown in /home1/tansennda/public_html/wp-content/plugins/hello.php on line 69
+[08-Jul-2024 04:27:43 America/Chicago] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home1/tansennda/public_html/wp-content/plugins/hello.php:69
+Stack trace:
+#0 {main}
+  thrown in /home1/tansennda/public_html/wp-content/plugins/hello.php on line 69
+[15-Jul-2024 22:49:28 America/Chicago] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home1/tansennda/public_html/wp-content/plugins/hello.php:69
+Stack trace:
+#0 {main}
+  thrown in /home1/tansennda/public_html/wp-content/plugins/hello.php on line 69
+[29-Sep-2024 13:51:21 America/Chicago] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home1/tansennda/public_html/wp-content/plugins/hello.php:69
+Stack trace:
+#0 {main}
+  thrown in /home1/tansennda/public_html/wp-content/plugins/hello.php on line 69
+[12-Nov-2024 16:26:17 America/Chicago] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home1/tansennda/public_html/wp-content/plugins/hello.php:69
+Stack trace:
+#0 {main}
+  thrown in /home1/tansennda/public_html/wp-content/plugins/hello.php on line 69
+[14-Nov-2024 13:14:07 America/Chicago] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home1/tansennda/public_html/wp-content/plugins/hello.php:69
+Stack trace:
+#0 {main}
+  thrown in /home1/tansennda/public_html/wp-content/plugins/hello.php on line 69
+[16-Nov-2024 13:01:32 America/Chicago] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home1/tansennda/public_html/wp-content/plugins/hello.php:69
+Stack trace:
+#0 {main}
+  thrown in /home1/tansennda/public_html/wp-content/plugins/hello.php on line 69
+[24-Nov-2024 19:10:03 America/Chicago] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home1/tansennda/public_html/wp-content/plugins/hello.php:69
+Stack trace:
+#0 {main}
+  thrown in /home1/tansennda/public_html/wp-content/plugins/hello.php on line 69
+[26-Nov-2024 03:16:43 America/Chicago] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home1/tansennda/public_html/wp-content/plugins/hello.php:69
+Stack trace:
+#0 {main}
+  thrown in /home1/tansennda/public_html/wp-content/plugins/hello.php on line 69
+[13-Dec-2024 16:42:32 America/Chicago] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home1/tansennda/public_html/wp-content/plugins/hello.php:69
+Stack trace:
+#0 {main}
+  thrown in /home1/tansennda/public_html/wp-content/plugins/hello.php on line 69
+[24-Dec-2024 09:33:16 America/Chicago] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home1/tansennda/public_html/wp-content/plugins/hello.php:69
+Stack trace:
+#0 {main}
+  thrown in /home1/tansennda/public_html/wp-content/plugins/hello.php on line 69
+[27-Dec-2024 22:48:08 America/Chicago] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home1/tansennda/public_html/wp-content/plugins/hello.php:69
+Stack trace:
+#0 {main}
+  thrown in /home1/tansennda/public_html/wp-content/plugins/hello.php on line 69
+[30-Dec-2024 19:27:43 America/Chicago] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home1/tansennda/public_html/wp-content/plugins/hello.php:69
+Stack trace:
+#0 {main}
+  thrown in /home1/tansennda/public_html/wp-content/plugins/hello.php on line 69
+[01-Jan-2025 16:33:46 America/Chicago] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home1/tansennda/public_html/wp-content/plugins/hello.php:69
+Stack trace:
+#0 {main}
+  thrown in /home1/tansennda/public_html/wp-content/plugins/hello.php on line 69
+[01-Jan-2025 23:26:38 America/Chicago] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home1/tansennda/public_html/wp-content/plugins/hello.php:69
+Stack trace:
+#0 {main}
+  thrown in /home1/tansennda/public_html/wp-content/plugins/hello.php on line 69
+[15-Jan-2025 07:07:49 America/Chicago] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home1/tansennda/public_html/wp-content/plugins/hello.php:69
+Stack trace:
+#0 {main}
+  thrown in /home1/tansennda/public_html/wp-content/plugins/hello.php on line 69
+[18-Jan-2025 19:38:56 America/Chicago] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home1/tansennda/public_html/wp-content/plugins/hello.php:69
+Stack trace:
+#0 {main}
+  thrown in /home1/tansennda/public_html/wp-content/plugins/hello.php on line 69
+[23-Jan-2025 17:14:05 America/Chicago] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home1/tansennda/public_html/wp-content/plugins/hello.php:69
+Stack trace:
+#0 {main}
+  thrown in /home1/tansennda/public_html/wp-content/plugins/hello.php on line 69
+[10-Feb-2025 11:08:31 America/Chicago] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home1/tansennda/public_html/wp-content/plugins/hello.php:69
+Stack trace:
+#0 {main}
+  thrown in /home1/tansennda/public_html/wp-content/plugins/hello.php on line 69
+[05-Sep-2025 06:12:06 America/Chicago] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home1/tansennda/public_html/wp-content/plugins/hello.php:69
+Stack trace:
+#0 {main}
+  thrown in /home1/tansennda/public_html/wp-content/plugins/hello.php on line 69
+[15-Sep-2025 23:40:12 America/Chicago] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home1/tansennda/public_html/wp-content/plugins/hello.php:69
+Stack trace:
+#0 {main}
+  thrown in /home1/tansennda/public_html/wp-content/plugins/hello.php on line 69
+[16-Sep-2025 04:52:41 America/Chicago] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home1/tansennda/public_html/wp-content/plugins/hello.php:69
+Stack trace:
+#0 {main}
+  thrown in /home1/tansennda/public_html/wp-content/plugins/hello.php on line 69
+[18-Sep-2025 01:58:26 America/Chicago] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home1/tansennda/public_html/wp-content/plugins/hello.php:69
+Stack trace:
+#0 {main}
+  thrown in /home1/tansennda/public_html/wp-content/plugins/hello.php on line 69
